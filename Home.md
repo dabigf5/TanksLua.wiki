@@ -14,7 +14,7 @@ The `tanks` library is globally available across all script contexts. It contain
 ----
 
 ### sendNotification (`optionTable`: `table`)
-Send a notification to the player using TanksLua's Notification API
+Play a sound, this is a shortcut for the `playSound` method in the `tanks.Drawing` class.
 #### Arguments
 1. `optionTable`: A table with keys describing the notification:
 * `text` (`string`): The text that should be displayed in the notification
@@ -30,14 +30,4 @@ Send a notification to the player using TanksLua's Notification API
 
 ## `java` library
 This library allows interfacing with tanks' Java classes. It is not implemented by TanksLua, but by the LuaJava library which it depends on. \
-For the main documentation of this library, see the [LuaJava documentation](https://gudzpoz.github.io/luajava/).
-
-There do however exist convenience extensions to this library, implemented by TanksLua.
-
-----
-### instanceOf (`class`: `__jclass__`, `object`: `__jobject__`)
-Performs the equivalent of Java's `instanceof` operation.
-#### Arguments
-1. `class`: The class to check if `object` is an instance of.
-2. `object`: The object to check for if it's an instance of `class`.
-----
+For the documentation of this library, see the [LuaJava documentation](https://gudzpoz.github.io/luajava/).
