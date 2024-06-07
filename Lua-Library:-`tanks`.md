@@ -16,10 +16,3 @@ Send a notification to the player using TanksLua's Notification API
 * `text` (`string`): The text that should be displayed in the notification
 * `seconds` (`number?`): The amount of seconds the notification should be active for. Cannot exceed 20, or an error will happen.
 ----
-## playSound (`soundName`: `string`, `pitch`: `number?`, `volume`: `number?`)
-Play a sound, this is a shortcut for the `playSound` method in the `tanks.Drawing` class.
-### Arguments
-1. `soundName`: The file name of the sound to play (must be in the vanilla game)
-2. `pitch`: The pitch to play the sound at
-3. `volume`: The volume to play the sound at
-----
