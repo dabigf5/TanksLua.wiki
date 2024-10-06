@@ -1,6 +1,8 @@
 # `tanks` library
 The `tanks` library is globally available across all script contexts. It contains shortcuts to things that would otherwise be possible with the `java` library.
 
+The primary purpose of this library is to make it possible to run your scripts on multiple versions with relative ease.
+
 ----
 ## Fields
 | Name | Type | Description |
